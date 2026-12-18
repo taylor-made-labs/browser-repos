@@ -1,8 +1,7 @@
 # browser-repos
 
-> Kiroween 2026 — **Skeleton Crew** entry. An independent, open-source,
-> Git-compatible **repository library for the browser**: real Git semantics
-> backed by **IndexedDB**, with no server and no native Git required.
+> An independent, open-source, Git-compatible **repository library for the browser**:
+> real Git semantics backed by **IndexedDB**, with no server and no native Git required.
 
 `browser-repos` gives the browser a real, multi-repo Git engine. You create
 repositories, write files, stage and commit, branch and switch, inspect history,
